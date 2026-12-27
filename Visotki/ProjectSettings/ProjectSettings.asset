@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 32
+  productGUID: 7e52af89585248febaaf005a5fd8ca20
+  companyName: Visotki
+  productName: Visotki
+  defaultScreenWidth: 1440
+  defaultScreenHeight: 900
+  m_ActiveColorSpace: 1
+  m_MTRendering: 1
+  runInBackground: 0
+  resizableWindow: 1
+  fullscreenMode: 3
+  defaultScreenOrientation: 3
+  bundleVersion: 0.1.0
+  applicationIdentifier:
+    Android: ru.visotki.trainer.unity
+    Standalone: ru.visotki.trainer.unity
+  overrideDefaultApplicationIdentifier: 1
+  AndroidBundleVersionCode: 1
+  AndroidMinSdkVersion: 29
+  AndroidTargetSdkVersion: 35
+  AndroidTargetArchitectures: 2
+  androidUseCustomKeystore: 0
+  androidFullscreenMode: 1
+  scriptingBackend:
+    Android: 1
+    Standalone: 0
+  activeInputHandler: 1
+  allowUnsafeCode: 0
+  usePlayerLog: 1
+  stripEngineCode: 1
+  scriptingDefineSymbols: {}
+  templatePackageId: 
+  projectName: Visotki

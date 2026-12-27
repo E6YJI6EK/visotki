@@ -1,0 +1,10 @@
+{
+  "name": "Visotki.OpenXR",
+  "rootNamespace": "Visotki",
+  "references": [
+    "Unity.InputSystem",
+    "Unity.XR.OpenXR",
+    "Unity.XR.Management"
+  ],
+  "autoReferenced": true
+}

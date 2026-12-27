@@ -1,0 +1,10 @@
+{
+  "name": "Visotki.Runtime",
+  "rootNamespace": "Visotki",
+  "references": [
+    "Unity.InputSystem",
+    "Unity.Collections"
+  ],
+  "allowUnsafeCode": true,
+  "autoReferenced": true
+}

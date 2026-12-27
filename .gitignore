@@ -1,0 +1,16 @@
+*.mp4
+*.tmp
+*.log
+.vscode/
+.idea/
+BuildCache/
+*.keystore
+*.jks
+Visotki/Library/
+Visotki/Temp/
+Visotki/UserSettings/
+Visotki/obj/
+Visotki/Logs/
+Visotki/Builds/
+Visotki/*.sln*
+Visotki/*.csproj
